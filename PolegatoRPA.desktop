@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=PolegatoRPA
+Comment=Lightweight RPA automation
+Exec=/home/junior/PolegatoRPA/.venv/bin/python /home/junior/thinclient_drives/_tmp/PolegatoRPA/main.py
+Icon=/home/junior/thinclient_drives/_tmp/PolegatoRPA/images/polegatorpa_256.png
+Categories=Utility;Development;
+Terminal=false
+StartupWMClass=PolegatoRPA

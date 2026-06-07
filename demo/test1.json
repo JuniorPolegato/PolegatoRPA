@@ -1,0 +1,199 @@
+[
+  {
+    "type": "Wait for image",
+    "value": "Sheet3 selected",
+    "wait": 0.1,
+    "extra": {
+      "image_b64": "iVBORw0KGgoAAAANSUhEUgAAACwAAAAOCAIAAADbgmlrAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAC9UlEQVQ4jWPU1dVlGGjANNAOYGBgYGBB5piZmSUmxisoKLx79/7GjRsTJkzk4+Ndtmxpe3vHjh07KbFGXV0tPj5eS0uTg4Pj2rVr/f0THz9+DJdFhISSklJ7e+vfv3/nzp23d+/eX79+ff78mRKLKyrKAwMDIGxeXr6PHz/MmTN31arVenp6FRVlyCoRIWFsbMTCwjJlyrQbN25QYjccmJub/fv3F8I+c+bMmTNnIGxVVVVVVRVklYiQePHiBQMDQ2Vlub+/Hz8/P7IiHx/v5cuXbdq0ISgoECJiZ2e7YMG8nTu3T5jQLyMjjSnS3d0pJCTk7e198OB+iGmMjIw6OjrR0VH6+noLFy5CNp9ZXFwcwnr06NGfP3/Mzc3s7e2DggLZ2dnPn7/Ay8sbHBwsLi4+Z85cWVlZNze3DRs2ysnJ9vX17t27d+HCxba21iYmpnfv3kETmTRpSmBgwKNHj6qra58+ffr//382NtYVK5YbGxv/+fPn2rXrV65cxeIIBgaGS5cub9iw8cmTJ/Lycvb29nfu3Hn//n1wcHBnZ9fmzVt+/Phhb2934MBBQ0MDMzMzbW1tCwtzYWFhdnb2d+/eo4nMmjXb39/v7Nmz69dv+P//PwMDw9+//xYtWnz8+HFRUdHg4KBjx469ffsOYi9K7mBgYPj27dv27TseP34ydepkCQnJe/fuMTAw/Pv3j4GB4evXr5BQ/fDhAwMDQ0ZG1vXr1yG63N3d0ESwgn///t24cXPr1q22tjZycnK3bt1Gd4Sdna23t/fFixd//frl7Oz079+/ixcvYDXr1KnTX79+LSwsmDZtGicn57dv3zBFLl689OnTJ21tbV1d3Zs3bzg6Ourp6V27dp2Tk8PX1+fnz5/I0YFImF+/fmNlZQkLC0tLS2VlZWtoaIS7FA28f/++vLzy798/nZ0d2dlZmpqamCIMDAwzZszk5OTs7GxXVlb59u2bsrJSdnZmUlLihw8fS0vLIPkAAhhHi20oGBSOAAC9iWJWu++dSwAAAABJRU5ErkJggg==",
+      "timeout": 3.0,
+      "on_timeout": "jump",
+      "on_timeout_mark": "Select Sheet3"
+    }
+  },
+  {
+    "type": "Go to Mark",
+    "value": "Ready",
+    "wait": 0.0,
+    "extra": {
+      "text": "Ready"
+    }
+  },
+  {
+    "type": "Mark",
+    "value": "Select Sheet3",
+    "wait": 0.1,
+    "extra": {
+      "text": "Select Sheet3"
+    }
+  },
+  {
+    "type": "Click image",
+    "value": "Try select Sheet3",
+    "wait": 0.1,
+    "extra": {
+      "image_b64": "iVBORw0KGgoAAAANSUhEUgAAADAAAAAPCAIAAAAtTNuoAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAC0UlEQVRIie2VXUhaYRjHn3PUlVBWRuJHMe3CvmxdmDd5EWuxKMiiD03L2VxWjAUjiIhaHUeXC2Kw3H0ara2IdtFql10Ijeb0JlwjxG+O08pC85zCXQgxjoIXXWwX/a9efs/D//nzvg+8iEwmg/9J6L8OQBU9I21qeqhSKfPy8k5Pz6xWq9lsQVF0Y+NTZ2fXbYYJBHy9Xi8U3s/Pz3c4HIuLby8uLrIHEovFSmUvhhkDgSCLxSooKLhNCAAYGnq2tfUZx/F4/HJ52exyuZhMpk73RKsdMJneU5ozPFlFhfjo6FcgEASAaDTq8XhuGai2VsJkMgEgEom4XC4AiMfj+/vf2Oyi9GaaQCCgoKsrcnjYQBCkz+dLJBIpiCDI4KCOz+fr9U8Vinan82c4HAaA+vr62dkZpbJXIqk5OPhOkiSFdHQoWloet7W1crlcq9UKACiKSiQ1CkX72trHcDiSPdDJyanN9qO5+dHY2Asul+t2u8/PzxEEGRjon5+fN5tXkslkd3fX7u7X4uJio3FuYmJydfVDZWVFVVWV2+2hEItlRSarn5mZ3d7+kvI3md6pVEoG457d7vD7/ZTpmZfa6XRimJHD4fT0dC8svNFqddfX1/F43OfzA8De3l5fnwoAqqurS0pKxsdfAgCLxQqFfqeTdPPR0ee5ubmNjY1TU5NqtYYgyOyBUsJxfGnJJJc38Hg8r9d7w0nyKnWIxWI2m216+tVNSSqVUkhGXV5e7uzsaLX9hYVFOI7/Xcqw1GVlZeXlIgBAUVQqlSIIEgwGMvoeHh4KhcK6ugcAQKPRcnJy0gkAnJ1FORwOAIhEIqFQCAAMBkMubyAIMhQKUTwz3BCbXaRWq0tLBTQazev1YZiRIEgUzRA9Foth2OuREQOKookEYbFY7HZHOllfXzcYDG1trZubmxqNhs/n0en04+PjuTksmUxSPJG7ryOL7gJl0x/epzIy0uT8TgAAAABJRU5ErkJggg==",
+      "timeout": 3.0,
+      "on_timeout": "jump",
+      "on_timeout_mark": "New sheet"
+    }
+  },
+  {
+    "type": "Wait for image",
+    "value": "Sheet3",
+    "wait": 0.1,
+    "extra": {
+      "image_b64": "iVBORw0KGgoAAAANSUhEUgAAACwAAAAOCAIAAADbgmlrAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAC9UlEQVQ4jWPU1dVlGGjANNAOYGBgYGBB5piZmSUmxisoKLx79/7GjRsTJkzk4+Ndtmxpe3vHjh07KbFGXV0tPj5eS0uTg4Pj2rVr/f0THz9+DJdFhISSklJ7e+vfv3/nzp23d+/eX79+ff78mRKLKyrKAwMDIGxeXr6PHz/MmTN31arVenp6FRVlyCoRIWFsbMTCwjJlyrQbN25QYjccmJub/fv3F8I+c+bMmTNnIGxVVVVVVRVklYiQePHiBQMDQ2Vlub+/Hz8/P7IiHx/v5cuXbdq0ISgoECJiZ2e7YMG8nTu3T5jQLyMjjSnS3d0pJCTk7e198OB+iGmMjIw6OjrR0VH6+noLFy5CNp9ZXFwcwnr06NGfP3/Mzc3s7e2DggLZ2dnPn7/Ay8sbHBwsLi4+Z85cWVlZNze3DRs2ysnJ9vX17t27d+HCxba21iYmpnfv3kETmTRpSmBgwKNHj6qra58+ffr//382NtYVK5YbGxv/+fPn2rXrV65cxeIIBgaGS5cub9iw8cmTJ/Lycvb29nfu3Hn//n1wcHBnZ9fmzVt+/Phhb2934MBBQ0MDMzMzbW1tCwtzYWFhdnb2d+/eo4nMmjXb39/v7Nmz69dv+P//PwMDw9+//xYtWnz8+HFRUdHg4KBjx469ffsOYi9K7mBgYPj27dv27TseP34ydepkCQnJe/fuMTAw/Pv3j4GB4evXr5BQ/fDhAwMDQ0ZG1vXr1yG63N3d0ESwgn///t24cXPr1q22tjZycnK3bt1Gd4Sdna23t/fFixd//frl7Oz079+/ixcvYDXr1KnTX79+LSwsmDZtGicn57dv3zBFLl689OnTJ21tbV1d3Zs3bzg6Ourp6V27dp2Tk8PX1+fnz5/I0YFImF+/fmNlZQkLC0tLS2VlZWtoaIS7FA28f/++vLzy798/nZ0d2dlZmpqamCIMDAwzZszk5OTs7GxXVlb59u2bsrJSdnZmUlLihw8fS0vLIPkAAhhHi20oGBSOAAC9iWJWu++dSwAAAABJRU5ErkJggg==",
+      "timeout": 3.0,
+      "on_timeout": "stop",
+      "on_timeout_mark": ""
+    }
+  },
+  {
+    "type": "Go to Mark",
+    "value": "Ready",
+    "wait": 0.0,
+    "extra": {
+      "text": "Ready"
+    }
+  },
+  {
+    "type": "Mark",
+    "value": "New sheet",
+    "wait": 0.0,
+    "extra": {
+      "text": "New sheet"
+    }
+  },
+  {
+    "type": "Click coord",
+    "value": "Sheet",
+    "wait": 0.1,
+    "extra": {
+      "x": 332,
+      "y": 82
+    }
+  },
+  {
+    "type": "Click coord",
+    "value": "Insert",
+    "wait": 0.1,
+    "extra": {
+      "x": 402,
+      "y": 324
+    }
+  },
+  {
+    "type": "Double-click coord",
+    "value": "Sheet name",
+    "wait": 0.1,
+    "extra": {
+      "x": 983,
+      "y": 448
+    }
+  },
+  {
+    "type": "Type text",
+    "value": "Sheet3",
+    "wait": 0.1,
+    "extra": {
+      "text": "Sheet3"
+    }
+  },
+  {
+    "type": "Click coord",
+    "value": "Ok",
+    "wait": 0.1,
+    "extra": {
+      "x": 1233,
+      "y": 742
+    }
+  },
+  {
+    "type": "Mark",
+    "value": "Ready",
+    "wait": 0.0,
+    "extra": {
+      "text": "Ready"
+    }
+  },
+  {
+    "type": "Click coord",
+    "value": "B2",
+    "wait": 0.1,
+    "extra": {
+      "x": 152,
+      "y": 264
+    }
+  },
+  {
+    "type": "Click coord",
+    "value": "D2",
+    "wait": 0.1,
+    "extra": {
+      "x": 326,
+      "y": 264
+    }
+  },
+  {
+    "type": "Loop start",
+    "value": "start here for each data line",
+    "wait": 0.0,
+    "extra": {}
+  },
+  {
+    "type": "Type text",
+    "value": "Teste",
+    "wait": 0.1,
+    "extra": {
+      "text": "Teste"
+    }
+  },
+  {
+    "type": "Press key",
+    "value": "tab",
+    "wait": 0.1,
+    "extra": {
+      "key": "tab"
+    }
+  },
+  {
+    "type": "Type column value",
+    "value": "col#0",
+    "wait": 0.1,
+    "extra": {
+      "column": 0,
+      "operator": "(none)",
+      "operand": 0.0,
+      "format": "Date",
+      "mask": "ddd, dd/MM/yyyy"
+    }
+  },
+  {
+    "type": "Press key",
+    "value": "tab",
+    "wait": 0.1,
+    "extra": {
+      "key": "tab"
+    }
+  },
+  {
+    "type": "Type column value",
+    "value": "col#2",
+    "wait": 0.1,
+    "extra": {
+      "column": 2,
+      "operator": "(none)",
+      "operand": 0.0,
+      "format": "Text",
+      "mask": "ddd, dd/MM/yyyy"
+    }
+  },
+  {
+    "type": "Press key",
+    "value": "enter",
+    "wait": 0.1,
+    "extra": {
+      "key": "enter"
+    }
+  }
+]

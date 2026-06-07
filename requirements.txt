@@ -1,0 +1,12 @@
+# Core
+PyQt6>=6.10
+PyAutoGUI>=0.9.1
+pynput>=1.8
+pyperclip>=1.11
+pillow>=11.0
+openpyxl>=3.1
+pyinstaller>=6.20
+
+# Optional: enables confidence-based image matching (~200 MB)
+# Required if you use PyAutoGUI's `confidence=` parameter
+# opencv-python>=4.10
