@@ -1,0 +1,499 @@
+0:00:00.600,0:00:02.060
+Hey guys, how's it going?
+
+0:00:02.060,0:00:03.280
+Is everything good with you?
+
+0:00:03.280,0:00:07.960
+I'm making a demonstration video here
+of a software I made,
+
+0:00:07.960,0:00:12.720
+an idea I've had for a long time.
+I managed to grab a few hours here and
+
+0:00:12.720,0:00:19.040
+implement this software. I think it turned out really cool,
+very functional, it's an RPA and it will
+
+0:00:19.040,0:00:22.000
+help a lot with day-to-day tasks.
+
+0:00:22.000,0:00:32.840
+I'm going to open a spreadsheet in Calc here,
+just so we can fill it out as an example,
+
+0:00:32.840,0:00:42.120
+this is the software, I made it with Qt, PyAutoGUI,
+if you want to use OpenCV to
+
+0:00:42.120,0:00:47.340
+do image matching, but it's not ideal
+when you want to work with
+
+0:00:47.340,0:00:51.000
+very exact things, which is the case here,
+but it supports it.
+
+0:00:52.000,0:00:57.560
+And this theme here turned out
+with some really cool colors.
+
+0:00:57.560,0:01:02.100
+So basically we work in three tabs,
+the first one is to load the data,
+
+0:01:02.100,0:01:07.420
+the second one is to set up the actions,
+and the third one is to execute, and it will
+
+0:01:07.420,0:01:08.840
+keep a log of the execution.
+
+0:01:08.840,0:01:15.360
+I'm going to load a file that I already
+have here as an example,
+
+0:01:15.360,0:01:20.800
+national holidays. So, if I open it here,
+I'll see that column 0 has the date.
+
+0:01:22.000,0:01:31.340
+Column 1 has the day of the week,
+and column 2 has the holiday.
+
+0:01:31.340,0:01:32.780
+Here are the actions, right?
+
+0:01:32.780,0:01:42.640
+I can take a screenshot of the screen,
+let me maximize here, a screenshot of the
+
+0:01:42.640,0:01:50.420
+screen, and then I can zoom in here by
+holding Ctrl and scrolling the wheel here
+
+0:01:50.420,0:01:51.000
+of the mouse,
+
+0:01:51.000,0:01:55.660
+and zoom in to better select an image
+that I want to click on.
+
+0:01:55.660,0:02:01.920
+So let's suppose I wanted to click on this
+floppy disk, I select it here and here
+
+0:02:01.920,0:02:09.540
+I will have the actions, actions related to the
+image, actions related to the coordinate,
+
+0:02:09.540,0:02:15.880
+here you can type a text, it will always
+work by copying and pasting this
+
+0:02:15.880,0:02:20.980
+text over at the position, press a key,
+like an enter, a tab,
+
+0:02:21.000,0:02:24.340
+and a combination.
+
+0:02:24.340,0:02:30.940
+Here it's the same thing, if you want to
+press a key, a combination of keys.
+
+0:02:30.940,0:02:35.220
+Here is for you to load values that...
+
+0:02:35.220,0:02:42.200
+to fill with values that
+are here in the columns.
+
+0:02:42.200,0:02:47.520
+So, here you will select
+which column you want.
+
+0:02:47.520,0:02:50.160
+Here I brought a...
+
+0:02:51.000,0:02:57.720
+and a screen that helps to choose what
+format you want, whether it'll be
+
+0:02:57.720,0:03:06.420
+date, whether it'll be time, whether it'll be date and time,
+numeric, whether it'll be currency, or a
+
+0:03:06.420,0:03:12.060
+format that you want to define here,
+for example, if it were a ZIP code, right?
+
+0:03:14.000,0:03:26.800
+Here I have the format of a ZIP code, I can click OK
+and it already brings the format and the ZIP code here,
+
+0:03:26.800,0:03:35.300
+if it's a text that will be in the column,
+you select text. Here are the jump marks,
+
+0:03:35.300,0:03:40.300
+so I create a mark and I can jump to that mark.
+On the image, I have here what will
+
+0:03:40.300,0:03:48.230
+happen when there is a timeout,
+it can stop the system, it simply stops,
+
+0:03:48.230,0:03:54.410
+or I can jump to a certain mark,
+this mark that always exists, which is
+
+0:03:54.410,0:03:56.030
+the loop start mark.
+
+0:03:56.030,0:03:59.690
+So when it finishes the whole script that's here,
+it goes back to the beginning.
+
+0:03:59.690,0:04:09.050
+The coordinates, I can click here, it calculates
+the coordinate and throws it here for me.
+
+0:04:09.050,0:04:12.250
+And I can come here and add a
+description for this coordinate.
+
+0:04:12.250,0:04:16.510
+So here I can put "print", for example.
+
+0:04:18.230,0:04:25.730
+But I made another little system here that helps a lot,
+so I'm going to delete this
+
+0:04:25.730,0:04:33.290
+"print" here, I can take here, for example,
+the menu here where I go to
+
+0:04:33.290,0:04:47.430
+sheet, insert sheet, OK, and click done.
+So it did these three steps here,
+
+0:04:47.430,0:04:49.200
+if I click run here,
+
+0:04:49.200,0:04:55.390
+it will wait one second, click,
+wait another second, then it goes
+
+0:04:55.390,0:04:59.090
+to the next, to the next coordinate.
+
+0:04:49.200,0:04:55.390
+So if I click run here we will see,
+it will click, click, click OK, OK.
+
+0:05:07.090,0:05:13.210
+So if I look over there, now I ended up
+having three tabs down here, right?
+
+0:05:13.210,0:05:23.550
+And I can rename these points, so that one
+clicked on sheet, then here it went to
+
+0:05:23.550,0:05:30.330
+insert, then here on OK.
+
+0:05:30.330,0:05:38.010
+And then I can select the points that I,
+the coordinates that I want to add
+
+0:05:38.010,0:05:42.170
+here, click OK here,
+it will add those two right there.
+
+0:05:43.210,0:05:52.690
+delete here, I can come back here, I want to
+insert all of them, I come here and insert all,
+
+0:05:52.690,0:06:02.590
+and I can come here and remove one, or remove all,
+one thing you can do for
+
+0:06:02.590,0:06:09.610
+example, if I come here to sheet, you see there's
+already a point 1, so I can already
+
+0:06:09.610,0:06:11.770
+come here and name it right here
+
+0:06:13.210,0:06:18.350
+Then I come here, it clicked on sheet again,
+I won't touch it, and on insert
+
+0:06:18.350,0:06:29.310
+sheet, I can come here and write "insert sheet",
+and here I click OK, I come
+
+0:06:29.310,0:06:36.030
+here and write "OK", and click done,
+it already comes with the names here. This was that
+
+0:06:36.030,0:06:39.730
+duplicate point, I can remove it,
+now it's ready.
+
+0:06:39.730,0:06:45.400
+so when you are going to click on many things,
+here it will click on Sheet,
+
+0:06:45.400,0:06:52.100
+on Insert Sheet, on OK and then...
+
+0:06:54.100,0:07:01.940
+It turned out I moved the mouse here and it didn't click.
+And then it generated another tab. It's important that
+
+0:07:01.940,0:07:07.700
+when it's executing,
+I can't keep moving the mouse or typing, right?
+
+0:07:07.700,0:07:15.480
+Well, basically that's it to explore,
+here we fill in what we
+
+0:07:15.480,0:07:21.560
+are going to do, and here in run we will execute,
+then it will execute
+
+0:07:21.560,0:07:27.460
+exactly what is there, right, on Sheet,
+on Insert, on OK, on Sheet, on
+
+0:07:27.460,0:07:32.420
+Insert, on OK... It's executing for each line, right?
+If I hit stop here
+
+0:07:37.700,0:07:44.560
+and after doing the test, I will see that
+for each line it executed that same
+
+0:07:44.560,0:07:51.560
+thing. But now that I already have one saved,
+so it doesn't take too long to build here
+
+0:07:51.560,0:07:56.600
+by hand, I'll bring it here for you.
+
+0:07:56.600,0:07:58.380
+So what does it do here?
+
+0:07:58.380,0:08:06.980
+It will see if I'm on tab 3,
+on sheet 3, if I'm not,
+
+0:08:06.980,0:08:16.100
+and it goes to this mark, SELECT SHEET 3,
+which is this mark right here, it comes
+
+0:08:16.100,0:08:20.660
+over here, if everything is OK, it goes to the line
+below, the line below is to go
+
+0:08:20.660,0:08:27.540
+to the READY mark, READY is here, it comes from
+here, which is to click on
+
+0:08:27.540,0:08:34.100
+two cells and here it starts writing, it's going to
+write "test", get the date that is
+
+0:08:34.100,0:08:36.960
+in column 1 and the text that is in column 2,
+
+0:08:36.980,0:08:43.000
+and the text that is in column 2, hits ENTER,
+the script is finished and it will go back
+
+0:08:43.000,0:08:47.920
+to this point here, which is the loop start.
+
+0:08:47.920,0:08:55.560
+So it will stay here infinitely until the lines
+that are loaded here run out,
+
+0:08:55.560,0:08:59.840
+in this case there are 1269 lines.
+
+0:08:59.980,0:09:07.000
+Well, so if it's not on tab 3,
+what is it going to do?
+
+0:09:07.000,0:09:11.940
+It's going to look for this tab 3, an image
+there that I cropped from tab 3, right?
+
+0:09:12.980,0:09:22.460
+I'll come here look, it'll come here, tab 3,
+I cropped an image, that's the one here, if
+
+0:09:22.460,0:09:24.980
+I double-click on it, it will show me the image
+
+0:09:24.980,0:09:31.940
+So this one you see has a lighter gray in the
+background and here it is
+
+0:09:31.940,0:09:34.400
+with a darker gray and bold.
+
+0:09:34.400,0:09:38.800
+So when I'm on the tab it's bold with dark gray,
+when I'm not on it
+
+0:09:38.800,0:09:42.980
+it's not bold and it's a lighter gray.
+
+0:09:42.980,0:09:48.980
+So it will see if it finds this image,
+if it finds it, it will click,
+
+0:09:48.980,0:09:54.880
+the function here is to click, the function here
+was just to find this image, wait
+0:09:54.880,0:10:00.400
+for this image to appear for 3 seconds,
+and here it tries to find it for 3 seconds,
+
+0:10:00.400,0:10:02.100
+if it doesn't find it, it goes to new sheet.
+
+0:10:02.100,0:10:07.210
+and sheet does what? Exactly what we did there
+as an example, it will create a
+
+0:10:07.210,0:10:19.290
+new a new a new sheet there, a new tab,
+and it will name it here sheet3
+
+0:10:19.290,0:10:19.550
+because it didn't find it so it will create it
+
+0:10:19.550,0:10:34.730
+created it created it created it, it follows here
+then now to fill in the data on this sheet3
+
+0:10:34.750,0:10:46.630
+Well, but here if it doesn't find it, if it finds it,
+it follows here, what does it do here?
+
+0:10:46.630,0:10:53.730
+It's going to click on sheet 3, it has to stay
+selected then, here this image
+
+0:10:53.730,0:10:59.830
+of it in bold with a very dark gray behind it
+would have to be found, if it's not
+
+0:10:59.830,0:11:02.510
+found it already stops here, as something went wrong.
+
+0:11:02.750,0:11:10.070
+If it finds it, it goes to this READY mark,
+which is here, where it clicks on two
+
+0:11:10.070,0:11:14.770
+cells and here begins the loop for filling in the data.
+
+0:11:14.770,0:11:20.430
+Basically that's what happens in this software,
+I'm going to run it, in this
+
+0:11:20.430,0:11:25.750
+script, I'm going to set it to run here,
+so you guys can see what happens.
+
+0:11:25.750,0:11:32.930
+and I'm not on tab 3, so here it's looking for
+it selected, I'm not,
+
+0:11:32.930,0:11:37.810
+it looked for it unselected, found it, did
+the clicks and already started to
+
+0:11:37.810,0:11:46.750
+fill it out, I'll go by the script that's there,
+no stop here, it's going to put the text
+
+0:11:46.750,0:11:55.470
+"test", hit tab, column 0 which is the date,
+and column 2 which
+
+0:11:55.470,0:11:56.770
+is the...
+
+0:11:56.770,0:12:00.390
+holiday description.
+
+0:12:00.390,0:12:05.970
+This date here that it's entering, you see that
+it has the day of the week here, this
+
+0:12:05.970,0:12:12.570
+here is those formattings I mentioned here,
+so I can come here, to have the day
+
+0:12:12.570,0:12:17.850
+of the week, it's 3Ds, 1, 2, 3, comma,
+so it'll come out in this format.
+
+0:12:18.470,0:12:23.990
+If I click here, OK,
+then it's already in this format.
+
+0:12:23.990,0:12:32.090
+I think it turned out to be a very intuitive
+system, works great, just one last test, if I
+
+0:12:32.090,0:12:41.090
+delete this tab 3, I'm going to delete it
+and run it again, it'll have to create it.
+
+0:12:41.090,0:12:45.290
+So we are going to see here the speed
+to create a tab, for example.
+
+0:12:45.470,0:12:51.150
+So here it'll start, it's checking
+if I'm selected on it,
+
+0:12:51.150,0:12:57.910
+I'm not, it'll check if it exists, it doesn't
+exist, so it'll create it, created it, I'm already
+
+0:12:57.910,0:13:02.470
+selected, it already started clicking
+and filling out, working very well.
+
+0:13:02.470,0:13:11.270
+So that's it guys, a simple, practical,
+fast software to work with, here the
+
+0:13:11.270,0:13:16.870
+image here is also easy for you to zoom
+in and crop, and when you are
+
+0:13:16.870,0:13:22.010
+working with coordinates you can go making
+that sequence of clicks or
+
+0:13:22.010,0:13:26.810
+if it's a click on this screen itself you can
+click here and it fills in the
+
+0:13:26.810,0:13:27.470
+coordinates
+
+0:13:27.470,0:13:32.930
+And that's it, thanks,
+thank you very much.

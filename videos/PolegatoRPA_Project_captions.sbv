@@ -1,0 +1,241 @@
+0:00:01.080,0:00:06.300
+Bom pessoal, aqui eu vou gravar um
+exemplo usando a RPA no project para
+
+0:00:06.300,0:00:09.280
+colocar as datas de feriados.
+
+0:00:09.280,0:00:24.260
+Vou iniciar um projeto, calendário,
+início aqui em novo, dados, dados, aqui,
+
+0:00:24.260,0:00:29.200
+bom, primeiro a gente precisa entender o
+processo manual, como que seria manual
+
+0:00:29.200,0:00:31.400
+para preencher esses dados?
+
+0:00:31.420,0:00:38.100
+Eu teria que clicar aqui, apertar F2,
+digitar a data aqui, por exemplo, dia 1º
+
+0:00:38.100,0:00:45.000
+do ano, dar um ENTER, voltar com uma seta
+para cima, uma seta para a esquerda,
+
+0:00:45.000,0:00:49.980
+apertar F2, CTRL+A e escrever o feriado
+aqui.
+
+0:00:49.980,0:01:03.340
+E aí ele vai para cá, aperto e seta para
+a direita e voltamos para o loop inicial,
+
+0:01:03.340,0:01:05.860
+apertar F2, digitar data e tudo mais.
+
+0:01:05.860,0:01:12.380
+Então entendido aqui como que é manual, a
+gente vem na RPA e vamos fazer agora esse
+
+0:01:12.380,0:01:13.600
+processo na RPA.
+
+0:01:13.980,0:01:26.820
+Primeira coisa aqui, carregar os dados.
+Vamos carregar os dados aqui, aí você pode na
+
+0:01:26.820,0:01:32.540
+planilha selecionar quais são os feriados
+que você quer importar ou colocar algum
+
+0:01:32.540,0:01:41.180
+que você queira, e aí só vai vir esses
+feriados aqui, que você quer importar, mas
+
+0:01:41.180,0:01:43.960
+essa daqui é a tabela original da Anbima,
+
+0:01:43.980,0:01:51.500
+e ela n xlsx ela s xlsx tem que salvar
+como xlsx para importar aqui e aqui.
+
+0:01:51.500,0:02:07.000
+gente vai fazer o processo no Project.
+Tirei o screenshot da tela, certo?
+
+0:02:07.000,0:02:17.000
+Aqui a gente vê que está Feriados e tal para a
+gente marcar aqui o lugar do primeiro clique
+
+0:02:17.511,0:02:22.531
+ou a gente já deixa posicionado lá, que
+no caso aqui já está posicionado, mas se
+
+0:02:22.531,0:02:29.651
+não tiver, vou colocar aqui que vai ser o
+primeiro clique, vai ser nessa posição
+
+0:02:29.651,0:02:31.431
+aqui, certo?
+
+0:02:31.511,0:02:43.251
+Ele já fez a posição lá, então aqui,
+posicionar, adicionar, tá aqui, certo?
+
+0:02:43.511,0:02:45.791
+Depois disso, vocês lembram, vamos fazer o que?
+
+0:02:45.791,0:03:05.791
+Pressionar F2, depois vamos colocar a
+data, que está na coluna 0, a coluna 0 é
+
+0:03:05.791,0:03:11.511
+a data, dia da semana a gente não vai
+usar, e o feriado está na coluna 2.
+
+0:03:11.511,0:03:21.000
+E depois a gente vem aqui, data na coluna 0, o formato
+de data, é este formato mesmo.
+
+0:03:21.000,0:03:30.971
+Se quiser mudar o formato você pode vir aqui
+e alterar o formato que você queira utilizar.
+
+0:03:30.971,0:03:31.993
+Adicionar aqui, já foi a data.
+
+0:03:32.511,0:03:41.291
+Depois a gente falou de dar um ENTER
+depois do ENTER ele vai para linha de baixo,
+
+0:03:41.291,0:03:50.700
+então apertar uma seta para cima depois uma
+seta para a esquerda para ele ir no campo
+
+0:03:50.700,0:03:56.022
+para a esquerda onde vai a descrição
+
+0:03:56.022,0:04:04.282
+E aí aqui, ele ficava com sem nome, então
+a gente precisa apertar o F2 aqui de novo,
+
+0:04:04.282,0:04:12.022
+na verdade, entrar em modo de edição, e aqui o
+CTRL+A, o CTRL+A vai ser um combo.
+
+0:04:12.022,0:04:25.582
+Vai selecionar o sem nome que ficava lá
+e agora tem que colocar a descrição
+
+0:04:25.582,0:04:36.162
+do feriado, coluna 2 e ela do tipo texto,
+adiciona aqui, ok, depois a gente dá um
+
+0:04:36.162,0:04:37.022
+ENTER, né?
+
+0:04:37.022,0:04:50.000
+E depois uma seta para a direita para 
+reposicionar na data.
+
+0:04:50.000,0:04:57.200
+Então, este clique aqui, na verdade, ele
+só vai correr uma vez antes do loop,
+
+0:04:57.200,0:05:01.000
+e este loop aqui vai executar para todas as
+linhas que estiverem lá.
+
+0:05:01.000,0:05:06.362
+Aperta F2, coloca a data, dá um enter,
+que ele vai para a gente de baixo, volta
+
+0:05:06.362,0:05:11.382
+para a linha de cima, vai para a esquerda,
+que é onde está o nome da exceção, do
+
+0:05:11.382,0:05:18.982
+feriado, aperta F2, CTRL+A para selecionar
+o que tiver lá, põe o texto novo, aqui
+
+0:05:18.982,0:05:22.822
+que é o feriado, dá um enter, que ele vai
+para a gente de baixo, é só apertar a seta
+
+0:05:22.822,0:05:25.962
+para a direita que ele volta na posição da
+data de início.
+
+0:05:25.962,0:05:29.602
+Ele segue esse fluxo aqui.
+
+0:05:29.602,0:05:33.900
+Vamos testar para ver se est tudo ok
+
+0:05:33.900,0:05:40.500
+Vamos aqui no Project, vou posicionar aqui
+na posição inicial que ele sempre deixa, né?
+
+0:05:40.500,0:05:49.900
+Então vamos executar... Espera 3 segundinhos...
+Ele clicou, F2, a data,
+
+0:05:49.900,0:06:00.533
+depois embaixo com Enter, voltou, voltou, F2, Ctrl+A, colocou a descrição, foi para
+data, F2, e assim ele vai.
+
+0:06:00.533,0:06:12.253
+Vamos tentar acelerar um pouco isso aqui,
+pegar essas linhas, voltar para cá, para a
+
+0:06:12.253,0:06:16.613
+gente ver que aqui está com um segundo
+entre cada operação.
+
+0:06:16.613,0:06:20.453
+Vamos mudar aqui para 0,1
+para ser bem rápido.
+
+0:06:20.453,0:06:29.053
+Não precisa esperar mais que isso.
+
+0:06:30.533,0:06:46.500
+F2
+0,1
+
+0:06:46.500,0:06:54.500
+Vamos ver se nessa velocidade
+o sistema acompanha...
+
+0:06:54.500,0:07:00.500
+Os 3 segundinhos para começar...
+Começou, agora vai que vai...
+
+0:07:00.500,0:07:08.273
+E aí, vamos ver a hora que termina, este
+também está tudo ok.
+
+0:07:08.273,0:07:14.713
+E está indo muito bem.
+
+0:07:14.713,0:07:16.353
+Mudou até de ano já.
+
+0:07:16.353,0:07:21.533
+Bom, vou encerrar por aqui, que era só para
+apresentação, posso mexer o mouse, porque
+
+0:07:21.533,0:07:24.913
+ele não está usando o mouse, mas se ele
+estivesse usando o mouse, eu não poderia
+
+0:07:24.913,0:07:26.293
+estar mexendo o mouse.
+
+0:07:26.293,0:07:28.893
+Está indo pela beleza.
+
+0:07:28.893,0:07:30.013
+Valeu gente!
