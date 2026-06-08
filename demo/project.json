@@ -1,0 +1,105 @@
+[
+  {
+    "type": "Click coord",
+    "value": "Posicionar",
+    "wait": 1.0,
+    "extra": {
+      "x": 753,
+      "y": 429
+    }
+  },
+  {
+    "type": "Loop start",
+    "value": "start here for each data line",
+    "wait": 0.0,
+    "extra": {}
+  },
+  {
+    "type": "Press key",
+    "value": "F2",
+    "wait": 0.1,
+    "extra": {
+      "key": "F2"
+    }
+  },
+  {
+    "type": "Type column value",
+    "value": "col#0",
+    "wait": 0.1,
+    "extra": {
+      "column": 0,
+      "operator": "(none)",
+      "operand": 0.0,
+      "format": "Date",
+      "mask": "dd/MM/yyyy"
+    }
+  },
+  {
+    "type": "Press key",
+    "value": "enter",
+    "wait": 0.1,
+    "extra": {
+      "key": "enter"
+    }
+  },
+  {
+    "type": "Press key",
+    "value": "up",
+    "wait": 0.1,
+    "extra": {
+      "key": "up"
+    }
+  },
+  {
+    "type": "Press key",
+    "value": "left",
+    "wait": 0.1,
+    "extra": {
+      "key": "left"
+    }
+  },
+  {
+    "type": "Press key",
+    "value": "F2",
+    "wait": 0.1,
+    "extra": {
+      "key": "F2"
+    }
+  },
+  {
+    "type": "Hotkey (combo)",
+    "value": "ctrl+a",
+    "wait": 0.1,
+    "extra": {
+      "key": "ctrl+a"
+    }
+  },
+  {
+    "type": "Type column value",
+    "value": "col#2",
+    "wait": 0.1,
+    "extra": {
+      "column": 2,
+      "operator": "(none)",
+      "operand": 0.0,
+      "format": "Text",
+      "mask": "dd/MM/yyyy"
+    }
+  },
+  {
+    "type": "Press key",
+    "value": "enter",
+    "wait": 0.1,
+    "extra": {
+      "key": "enter"
+    }
+  },
+  {
+    "type": "Press key",
+    "value": "right",
+    "wait": 0.1,
+    "extra": {
+      "key": "right"
+    }
+  }
+]
